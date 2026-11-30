@@ -47,7 +47,7 @@ public class Proyecto_G5 {
                 System.out.print("Ingrese nuevamente las horas de sueño:");
                 horasS = tcl.nextDouble();
             }
-            System.out.print("Ingrese los minutos de actividad fisica del dia:");
+            System.out.print("Ingrese los minutos de actividad fisica del dia: ");
             actFisica = tcl.nextInt();
             while (actFisica < 0 || actFisica > 1440) {
                 System.out.println("Error:Ingrese una cantidad entre 0 y 1440");
@@ -60,32 +60,32 @@ public class Proyecto_G5 {
             boolean cumpleAgua = (aguaD >= metaAgua);
             boolean cumpleSueno = (horasS >= metaSueno);
             boolean cumpleActF = (actFisica >= metaActF);
-            System.out.println("\n---RESUMEN DEL DIA" + dias + "---");
+            System.out.println("\n---RESUMEN DEL DIA " + dias + "---");
             if (cumpleAgua) {
                 diasAgua ++;
-            System.out.println("Meta de Hidratación: CUMPLIDA \n" + aguaD + "l");
+            System.out.println("Meta de Hidratacion: CUMPLIDA \n" + aguaD + " l");
             } else {
-                System.out.println("Meta de Hidratación: NO CUMPLIDA\n" + aguaD +
+                System.out.println("Meta de Hidratacion: NO CUMPLIDA\n" + aguaD +
                         " l");
             }
             if (cumpleSueno) {
                 diasSueno ++;
-            System.out.println("Meta de Descanso: CUMPLIDA \n" + horasS + "h");
+            System.out.println("Meta de Descanso: CUMPLIDA \n" + horasS + " h");
             } else {
                 System.out.println("Meta de Descanso: NO CUMPLIDA\n" + horasS +
                         " h");
             }
             if (cumpleActF) {
                 diasActF ++;
-            System.out.println("Meta de Actividad Física: CUMPLIDA \n"                               
+            System.out.println("Meta de Actividad Fisica: CUMPLIDA \n"                               
                     + actFisica + " minutos");
             } else {
-                System.out.println("Meta de Actividad Física: NO CUMPLIDA\n" + 
+                System.out.println("Meta de Actividad Fisica: NO CUMPLIDA\n" + 
                         actFisica + " minutos");
             }
             if (cumpleAgua && cumpleSueno && cumpleActF) {
                 diasTodo ++;
-                System.out.println("¡Cumpliste las tres metas hoy!");
+                System.out.println("Cumpliste las tres metas hoy!");
             } else {
                 System.out.println("No se cumplieron todas las metas hoy.");
             }        
@@ -97,28 +97,28 @@ public class Proyecto_G5 {
         promSuenio = Math.round(promSuenio * 100.0)/ 100.0;
         porcenGeneral= Math.round(porcenGeneral * 100.0)/ 100.0;
         System.out.println("\n=====================================================");
-        System.out.println("REPORTE SEMANAL DE HÁBITOS SALUDABLES");
+        System.out.println("REPORTE SEMANAL DE HABITOS SALUDABLES");
         System.out.println("Indicador                                       | Resultado");
         System.out.println("-------------------------------------------------------");
         System.out.println("1. Cantidad total de agua consumida             |" + totalAgua
                 + " litros");
         System.out.println("2. Promedio de horas de Sueño                   |" 
                 + promSuenio + " horas");
-        System.out.println("3. Tiempo total dedicado a actividad física     |" 
+        System.out.println("3. Tiempo total dedicado a actividad fisica     |" 
                 + totalActF + " minutos");
-        System.out.println("4. Días con meta de hidratación cumplida        |" 
-                + diasAgua + " días");
-        System.out.println("5. Días con meta de descanso cumplida           |"
-                + diasSueno + " días");
-        System.out.println("6. Días con meta de actividad física cumplida   |" 
-                + diasActF + " días");
-        System.out.println("7. Días con las tres metas cumplidas a la vez    |"
-                + diasTodo + " días");
+        System.out.println("4. Dias con meta de hidratacion cumplida        |" 
+                + diasAgua + " dias");
+        System.out.println("5. Dias con meta de descanso cumplida           |"
+                + diasSueno + " dias");
+        System.out.println("6. Dias con meta de actividad fisica cumplida   |" 
+                + diasActF + " dias");
+        System.out.println("7. Dias con las tres metas cumplidas a la vez    |"
+                + diasTodo + " dias");
         System.out.println("8. Porcentaje general de cumplimiento (sobre 21) |" + 
                 porcenGeneral + " %");
-        System.out.println("Nota: La Herramienta presenta Información"
-                + " descriptiva, no es un sistema de diagnóstico, ni "
-                + "recomendación médica ");
+        System.out.println("Nota: La herramienta presenta informacion"
+                + " descriptiva, no es un sistema de diagnostico, ni "
+                + "recomendacion medica ");
         System.out.println("==================================================");
         } 
     }
@@ -238,7 +238,7 @@ Indicador                                       | Resultado
 6. D�as con meta de actividad f�sica cumplida   |4 d�as
 7. D�as con las tres metas cumplidas a la vez    |3 d�as
 8. Porcentaje general de cumplimiento (sobre 21) |61.9 %
-Nota: La Herramienta presenta Informaci�n descriptiva, no es un sistema de
+Nota: La herramienta presenta informaci�n descriptiva, no es un sistema de
 * diagn�stico, ni recomendaci�n m�dica 
 ==================================================
 BUILD SUCCESSFUL (total time: 1 minute 4 seconds)
