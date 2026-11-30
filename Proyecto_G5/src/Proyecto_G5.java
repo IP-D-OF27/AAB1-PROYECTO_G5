@@ -66,22 +66,22 @@ public class Proyecto_G5 {
             System.out.println("Meta de Hidratación: CUMPLIDA \n" + aguaD + "l");
             } else {
                 System.out.println("Meta de Hidratación: NO CUMPLIDA\n" + aguaD +
-                        "l");
+                        " l");
             }
             if (cumpleSueno) {
                 diasSueno ++;
             System.out.println("Meta de Descanso: CUMPLIDA \n" + horasS + "h");
             } else {
                 System.out.println("Meta de Descanso: NO CUMPLIDA\n" + horasS +
-                        "h");
+                        " h");
             }
             if (cumpleActF) {
                 diasActF ++;
             System.out.println("Meta de Actividad Física: CUMPLIDA \n"                               
-                    + actFisica + "minutos");
+                    + actFisica + " minutos");
             } else {
                 System.out.println("Meta de Actividad Física: NO CUMPLIDA\n" + 
-                        actFisica + "minutos");
+                        actFisica + " minutos");
             }
             if (cumpleAgua && cumpleSueno && cumpleActF) {
                 diasTodo ++;
@@ -122,3 +122,7 @@ public class Proyecto_G5 {
         System.out.println("==================================================");
         } 
     }
+/**
+ * EVIDENCIA:
+
+ */ 
