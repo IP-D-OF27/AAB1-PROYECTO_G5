@@ -123,6 +123,125 @@ public class Proyecto_G5 {
         } 
     }
 /**
- * EVIDENCIA:
+ * EVIDENCIA: run:
+Ingrese su meta de agua diario(litros): 7
+Ingrese su meta diaria de horas de sue�o(horas): 8
+Ingrese su meta diaria de actividad fisica(min): 60
+Dia: 1
+Ingrese el consumo de agua del dia(litros): 
+7
+Ingrese las horas de sue�o del dia: 8
+Ingrese los minutos de actividad fisica del dia:60
+
+---RESUMEN DEL DIA1---
+Meta de Hidrataci�n: CUMPLIDA 
+7.0l
+Meta de Descanso: CUMPLIDA 
+8.0h
+Meta de Actividad F�sica: CUMPLIDA 
+60 minutos
+�Cumpliste las tres metas hoy!
+Dia: 2
+Ingrese el consumo de agua del dia(litros): 
+7
+Ingrese las horas de sue�o del dia: 8
+Ingrese los minutos de actividad fisica del dia:60
+
+---RESUMEN DEL DIA2---
+Meta de Hidrataci�n: CUMPLIDA 
+7.0l
+Meta de Descanso: CUMPLIDA 
+8.0h
+Meta de Actividad F�sica: CUMPLIDA 
+60 minutos
+�Cumpliste las tres metas hoy!
+Dia: 3
+Ingrese el consumo de agua del dia(litros): 
+5
+Ingrese las horas de sue�o del dia: 7
+Ingrese los minutos de actividad fisica del dia:60
+
+---RESUMEN DEL DIA3---
+Meta de Hidrataci�n: NO CUMPLIDA
+5.0 l
+Meta de Descanso: NO CUMPLIDA
+7.0 h
+Meta de Actividad F�sica: CUMPLIDA 
+60 minutos
+No se cumplieron todas las metas hoy.
+Dia: 4
+Ingrese el consumo de agua del dia(litros): 
+7
+Ingrese las horas de sue�o del dia: 4
+Ingrese los minutos de actividad fisica del dia:30
+
+---RESUMEN DEL DIA4---
+Meta de Hidrataci�n: CUMPLIDA 
+7.0l
+Meta de Descanso: NO CUMPLIDA
+4.0 h
+Meta de Actividad F�sica: NO CUMPLIDA
+30 minutos
+No se cumplieron todas las metas hoy.
+Dia: 5
+Ingrese el consumo de agua del dia(litros): 
+7
+Ingrese las horas de sue�o del dia: 7
+Ingrese los minutos de actividad fisica del dia:0
+
+---RESUMEN DEL DIA5---
+Meta de Hidrataci�n: CUMPLIDA 
+7.0l
+Meta de Descanso: NO CUMPLIDA
+7.0 h
+Meta de Actividad F�sica: NO CUMPLIDA
+0 minutos
+No se cumplieron todas las metas hoy.
+Dia: 6
+Ingrese el consumo de agua del dia(litros): 
+7
+Ingrese las horas de sue�o del dia: 8
+Ingrese los minutos de actividad fisica del dia:60
+
+---RESUMEN DEL DIA6---
+Meta de Hidrataci�n: CUMPLIDA 
+7.0l
+Meta de Descanso: CUMPLIDA 
+8.0h
+Meta de Actividad F�sica: CUMPLIDA 
+60 minutos
+�Cumpliste las tres metas hoy!
+Dia: 7
+Ingrese el consumo de agua del dia(litros): 
+4
+Ingrese las horas de sue�o del dia: 9
+Ingrese los minutos de actividad fisica del dia:45
+
+---RESUMEN DEL DIA7---
+Meta de Hidrataci�n: NO CUMPLIDA
+4.0 l
+Meta de Descanso: CUMPLIDA 
+9.0h
+Meta de Actividad F�sica: NO CUMPLIDA
+45 minutos
+No se cumplieron todas las metas hoy.
+
+=====================================================
+REPORTE SEMANAL DE H�BITOS SALUDABLES
+Indicador                                       | Resultado
+-------------------------------------------------------
+1. Cantidad total de agua consumida             |44.0 litros
+2. Promedio de horas de Sue�o                   |7.29 horas
+3. Tiempo total dedicado a actividad f�sica     |315 minutos
+4. D�as con meta de hidrataci�n cumplida        |5 d�as
+5. D�as con meta de descanso cumplida           |4 d�as
+6. D�as con meta de actividad f�sica cumplida   |4 d�as
+7. D�as con las tres metas cumplidas a la vez    |3 d�as
+8. Porcentaje general de cumplimiento (sobre 21) |61.9 %
+Nota: La Herramienta presenta Informaci�n descriptiva, no es un sistema de
+* diagn�stico, ni recomendaci�n m�dica 
+==================================================
+BUILD SUCCESSFUL (total time: 1 minute 4 seconds)
+
 
  */ 
